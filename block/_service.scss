@@ -1,0 +1,63 @@
+.service {
+  width: 100%;
+  margin-top: 100px;
+
+  &__title {
+    text-align: center;
+    /* Our services */
+
+    font-family: "Mulish";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 56px;
+    /* identical to box height, or 156% */
+
+    color: #000000;
+
+    mix-blend-mode: normal;
+  }
+
+  &__hr {
+    border: none;
+    background-color: black;
+    border-radius: 20px;
+    width: 100px;
+    margin: 20px auto;
+    border: 2px solid;
+  }
+
+  &__text {
+    text-align: center;
+    width: 70%;
+    margin: auto;
+  }
+
+  &__cards {
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-evenly;
+    width: 350px;
+    height: 300px;
+    padding: 20px 30px;
+    border: 1px solid;
+    border-radius: 20px;
+  }
+}
+
+
+@media (max-width:1200px){
+    .service{
+
+
+    }
+}

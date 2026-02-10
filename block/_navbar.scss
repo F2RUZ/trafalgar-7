@@ -1,0 +1,47 @@
+.navbar {
+  width: 100%;
+  display: flex;
+  align-self: center;
+  justify-content: space-between;
+
+  &__list {
+    display: flex;
+    align-self: center;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  &__burger {
+    display: none;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 3px;
+
+    & div {
+      width: 25px;
+      height: 3px;
+      background-color: black;
+      border-radius: 10px;
+
+      &:nth-child(2) {
+        width: 20px;
+      }
+    }
+  }
+}
+
+@media (max-width: 1200px) {
+  .navbar {
+    width: 90%;
+    margin: auto;
+
+    &__list {
+      display: none;
+    }
+
+    &__burger {
+      display: flex;
+    }
+  }
+}

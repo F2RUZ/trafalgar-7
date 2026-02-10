@@ -1,0 +1,199 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Mulish";
+}
+
+a {
+  text-decoration: none;
+}
+
+li {
+  list-style: none;
+}
+
+.container {
+  width: 1200px;
+  margin: auto;
+}
+
+.wrapper {
+  background-color: whitesmoke;
+}
+
+@media (max-width: 1200px) {
+  .container {
+    width: 90%;
+  }
+}
+.navbar {
+  width: 100%;
+  display: flex;
+  align-self: center;
+  justify-content: space-between;
+}
+.navbar__list {
+  display: flex;
+  align-self: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+.navbar__burger {
+  display: none;
+  align-items: start;
+  justify-content: center;
+  flex-direction: column;
+  gap: 3px;
+}
+.navbar__burger div {
+  width: 25px;
+  height: 3px;
+  background-color: black;
+  border-radius: 10px;
+}
+.navbar__burger div:nth-child(2) {
+  width: 20px;
+}
+
+@media (max-width: 1200px) {
+  .navbar {
+    width: 90%;
+    margin: auto;
+  }
+  .navbar__list {
+    display: none;
+  }
+  .navbar__burger {
+    display: flex;
+  }
+}
+.intro {
+  width: 100%;
+  margin-top: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.intro__title {
+  width: 450px;
+  font-family: "Mulish";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  /* or 117% */
+  color: #000000;
+  mix-blend-mode: normal;
+}
+.intro__text {
+  width: 500px;
+  font-family: "Mulish";
+  font-style: normal;
+  font-weight: 300;
+  font-size: 21px;
+  line-height: 32px;
+  /* or 152% */
+  color: #7d7987;
+  mix-blend-mode: normal;
+  margin: 20px 0;
+}
+.intro__btn {
+  /* consult btn */
+  width: 200px;
+  height: 57px;
+  background: #458ff6;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  border-radius: 55px;
+  font-family: "Mulish";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 60px;
+  /* or 333% */
+  color: #ffffff;
+  mix-blend-mode: normal;
+  border: none;
+}
+
+@media (max-width: 1200px) {
+  .intro {
+    width: 90%;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+  }
+  .intro__title {
+    width: 100%;
+    text-align: center;
+  }
+  .intro__text {
+    width: 90%;
+    text-align: center;
+    margin: 20px auto;
+  }
+  .intro__btn {
+    display: block;
+    margin: auto;
+  }
+  .intro__right {
+    width: 100%;
+  }
+  .intro__right img {
+    width: 100%;
+  }
+}
+.service {
+  width: 100%;
+  margin-top: 100px;
+}
+.service__title {
+  text-align: center;
+  /* Our services */
+  font-family: "Mulish";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 56px;
+  /* identical to box height, or 156% */
+  color: #000000;
+  mix-blend-mode: normal;
+}
+.service__hr {
+  border: none;
+  background-color: black;
+  border-radius: 20px;
+  width: 100px;
+  margin: 20px auto;
+  border: 2px solid;
+}
+.service__text {
+  text-align: center;
+  width: 70%;
+  margin: auto;
+}
+.service__cards {
+  margin-top: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+.service__card {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: space-evenly;
+  width: 350px;
+  height: 300px;
+  padding: 20px 30px;
+  border: 1px solid;
+  border-radius: 20px;
+}
+
+.leading {
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  gap: 50px;
+}/*# sourceMappingURL=style.css.map */
